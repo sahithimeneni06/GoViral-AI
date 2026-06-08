@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+
+mlruns/
+.zen/
+
+*.pkl
+*.joblib
+
+.ipynb_checkpoints/
+
+.env

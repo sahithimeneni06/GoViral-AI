@@ -1,0 +1,7 @@
+streamlit==1.8.1
+markupsafe==1.1.1
+
+scikit-learn
+mlflow
+pandas
+numpy
