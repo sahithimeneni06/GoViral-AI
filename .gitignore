@@ -10,4 +10,4 @@ mlruns/
 
 .ipynb_checkpoints/
 
-.env
+.envmlflow.db
